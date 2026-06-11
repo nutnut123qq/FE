@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "title": "Fe Project",
+    "description": "Frontend project scaffold"
+  },
+  "home": {
+    "title": "Home",
+    "welcome": "Welcome to Fe Project"
+  },
+  "navbar": {
+    "home": "Home",
+    "courses": "Courses",
+    "programs": "Programs",
+    "login": "Login"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  }
+}

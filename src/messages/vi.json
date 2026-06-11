@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "title": "Fe Project",
+    "description": "Dự án frontend scaffold"
+  },
+  "home": {
+    "title": "Trang chủ",
+    "welcome": "Chào mừng đến với Fe Project"
+  },
+  "navbar": {
+    "home": "Trang chủ",
+    "courses": "Khóa học",
+    "programs": "Chương trình",
+    "login": "Đăng nhập"
+  },
+  "theme": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "system": "Hệ thống"
+  }
+}
